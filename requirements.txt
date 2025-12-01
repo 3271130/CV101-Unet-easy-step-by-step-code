@@ -1,0 +1,8 @@
+torch>=2.3.0+cu121
+torchvision>=0.18.0+cu121
+torchaudio>=2.3.0+cu121
+
+albumentations>=1.3.0
+tqdm>=4.65.0
+numpy>=1.24.0,<2.0.0
+opencv-python>=4.8.0
